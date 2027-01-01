@@ -1,0 +1,16 @@
+public class io/github/happyx94/cfaccess/servlet/CfAccessFilter : jakarta/servlet/Filter {
+	public static final field AUTH_TYPE Ljava/lang/String;
+	public static final field Companion Lio/github/happyx94/cfaccess/servlet/CfAccessFilter$Companion;
+	public static final field IDENTITY_ATTRIBUTE Ljava/lang/String;
+	public fun <init> ()V
+	public fun <init> (Lio/github/happyx94/cfaccess/CfAccessVerifier;)V
+	public fun doFilter (Ljakarta/servlet/ServletRequest;Ljakarta/servlet/ServletResponse;Ljakarta/servlet/FilterChain;)V
+	public static final fun identity (Ljakarta/servlet/ServletRequest;)Lio/github/happyx94/cfaccess/CfAccessIdentity;
+	public fun init (Ljakarta/servlet/FilterConfig;)V
+	protected fun onDenied (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Lio/github/happyx94/cfaccess/CfAccessException;)V
+}
+
+public final class io/github/happyx94/cfaccess/servlet/CfAccessFilter$Companion {
+	public final fun identity (Ljakarta/servlet/ServletRequest;)Lio/github/happyx94/cfaccess/CfAccessIdentity;
+}
+

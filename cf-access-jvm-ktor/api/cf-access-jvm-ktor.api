@@ -1,0 +1,19 @@
+public final class io/github/happyx94/cfaccess/ktor/CfAccessAuthKt {
+	public static final fun cfAccess (Lio/ktor/server/auth/AuthenticationConfig;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun cfAccess$default (Lio/ktor/server/auth/AuthenticationConfig;Ljava/lang/String;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public static final fun getCfAccessIdentity (Lio/ktor/server/application/ApplicationCall;)Lio/github/happyx94/cfaccess/CfAccessIdentity;
+}
+
+public final class io/github/happyx94/cfaccess/ktor/CfAccessAuthenticationProvider : io/ktor/server/auth/AuthenticationProvider {
+	public fun onAuthenticate (Lio/ktor/server/auth/AuthenticationContext;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/github/happyx94/cfaccess/ktor/CfAccessAuthenticationProvider$Config : io/ktor/server/auth/AuthenticationProvider$Config {
+	public final fun getReadCookie ()Z
+	public final fun getVerifier ()Lio/github/happyx94/cfaccess/CfAccessVerifier;
+	public final fun onDenied (Lkotlin/jvm/functions/Function3;)V
+	public final fun setReadCookie (Z)V
+	public final fun setVerifier (Lio/github/happyx94/cfaccess/CfAccessVerifier;)V
+	public final fun validate (Lkotlin/jvm/functions/Function3;)V
+}
+
